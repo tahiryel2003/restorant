@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zeytun Restaurant iletişim ve rezervasyon — Kadıköy Bağdat Caddesi'ndeki restoranımıza ulaşın, online rezervasyon yapın. Tel: +90 216 348 77 55." />
+  <meta name="keywords" content="Zeytun restaurant iletişim, İstanbul rezervasyon, Kadıköy restoran rezervasyon, online rezervasyon, restoran telefon" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="İletişim &amp; Rezervasyon — Zeytun Restaurant" />
+  <meta property="og:description" content="Zeytun Restaurant'ta masanızı ayırtın. Bağdat Caddesi No: 142, Kadıköy, İstanbul. Tel: +90 216 348 77 55." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <title>İletişim &amp; Rezervasyon — Zeytun Restaurant | Kadıköy, İstanbul</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data for Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Zeytun Restaurant",
+    "description": "İstanbul Kadıköy'de otantik Türk mutfağı.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bağdat Caddesi No: 142",
+      "addressLocality": "Kadıköy",
+      "addressRegion": "İstanbul",
+      "addressCountry": "TR"
+    },
+    "telephone": "+90-216-348-77-55",
+    "email": "rezervasyon@zeytunrestaurant.com",
+    "openingHours": ["Mo-Th 12:00-23:00", "Fr-Su 12:00-01:00"],
+    "servesCuisine": "Turkish",
+    "priceRange": "₺₺₺"
+  }
+  </script>
+</head>
+<body class="page-zr page-contact">
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="zr-cursor" id="zrCursor" aria-hidden="true"></div>
+  <div class="zr-cursor-ring" id="zrCursorRing" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Zeytun Restaurant Ana Sayfa">
+        <span class="nav-logo-text">Zeytun</span>
+        <span class="nav-logo-sub">Restaurant &amp; Lounge</span>
+      </a>
+      <nav class="nav-links" role="navigation" aria-label="Ana gezinme menüsü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="about.html">Hakkımızda</a>
+        <a href="menu.html">Menü</a>
+        <a href="gallery.html">Galeri</a>
+        <a href="contact.html" class="active" aria-current="page">İletişim</a>
+      </nav>
+      <a href="#rezervasyon" class="nav-cta">Rezervasyon</a>
+      <button class="nav-toggle" aria-label="Navigasyon menüsünü aç" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-mobile" role="navigation" aria-label="Mobil navigasyon menüsü">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="about.html">Hakkımızda</a>
+    <a href="menu.html">Menü</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="contact.html">İletişim</a>
+    <a href="#rezervasyon" class="nav-cta">Rezervasyon Yap</a>
+  </nav>
+
+  <main>
+
+  <section class="ab-hero" aria-labelledby="ct-h1">
+    <div class="ab-hero-bg" aria-hidden="true">
+      <img src="images/background contact.jpg" alt="" loading="eager" fetchpriority="high" />
+      <div class="ab-hero-overlay"></div>
+    </div>
+    <div class="ab-hero-deco" aria-hidden="true">
+      <span class="ab-hero-est">Est. 2008</span>
+      <span class="ab-hero-deco-line"></span>
+    </div>
+    <div class="ab-hero-content">
+      <p class="ab-hero-eyebrow">
+        <span class="zr-eyebrow-dash"></span>
+        Kadıköy, İstanbul
+        <span class="zr-eyebrow-dash"></span>
+      </p>
+      <h1 id="ct-h1" class="ab-hero-title">İletişim &amp;<br><em>Rezervasyon</em></h1>
+      <p class="ab-hero-sub">Masanızı ayırtın,<br>sizi bekliyoruz.</p>
+    </div>
+    <div class="ab-hero-scroll" aria-hidden="true"><span class="ab-scroll-line"></span></div>
+  </section>
+
+  <section class="ct-main" id="iletisim">
+
+    <!-- Background image -->
+    <div class="ct-bg" aria-hidden="true">
+      <img src="images/background contact.jpg" alt="" loading="lazy" />
+      <div class="ct-bg-overlay"></div>
+    </div>
+
+    <div class="ct-inner">
+
+      <!-- 1. Online Rezervasyon Formu -->
+      <div id="rezervasyon" class="ct-form-wrap zr-reveal">
+        <div class="ct-form-head">
+          <span class="zr-tag">Online Rezervasyon</span>
+          <h2 class="ct-form-title">Masanızı <em>Ayırtın</em></h2>
+        </div>
+
+        <form id="reservation-form" class="ct-form" novalidate aria-label="Rezervasyon formu">
+
+          <div class="ct-form-row ct-form-row--4">
+            <div class="ct-field">
+              <label class="ct-label" for="first-name">Ad</label>
+              <input class="ct-input" type="text" id="first-name" name="first_name" placeholder="Adınız" required autocomplete="given-name" />
+            </div>
+            <div class="ct-field">
+              <label class="ct-label" for="last-name">Soyad</label>
+              <input class="ct-input" type="text" id="last-name" name="last_name" placeholder="Soyadınız" required autocomplete="family-name" />
+            </div>
+            <div class="ct-field">
+              <label class="ct-label" for="phone">Telefon</label>
+              <input class="ct-input" type="tel" id="phone" name="phone" placeholder="+90 5__ ___ __ __" required autocomplete="tel" />
+            </div>
+            <div class="ct-field">
+              <label class="ct-label" for="email">E-posta</label>
+              <input class="ct-input" type="email" id="email" name="email" placeholder="ornek@eposta.com" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="ct-form-row ct-form-row--4">
+            <div class="ct-field">
+              <label class="ct-label" for="date">Tarih</label>
+              <input class="ct-input" type="date" id="date" name="date" required />
+            </div>
+            <div class="ct-field">
+              <label class="ct-label" for="time">Saat</label>
+              <select class="ct-input ct-select" id="time" name="time" required>
+                <option value="" disabled selected>Saat seçin</option>
+                <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option>
+                <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option>
+              </select>
+            </div>
+            <div class="ct-field">
+              <label class="ct-label" for="guests">Kişi Sayısı</label>
+              <select class="ct-input ct-select" id="guests" name="guests" required>
+                <option value="" disabled selected>Kişi sayısı</option>
+                <option value="1">1 Kişi</option><option value="2">2 Kişi</option><option value="3">3 Kişi</option>
+                <option value="4">4 Kişi</option><option value="5">5 Kişi</option><option value="6">6 Kişi</option>
+                <option value="7-10">7–10 Kişi</option><option value="11-15">11–15 Kişi</option>
+                <option value="15+">15+ Kişi (Özel Etkinlik)</option>
+              </select>
+            </div>
+            <div class="ct-field">
+              <label class="ct-label" for="occasion">Özel Gün</label>
+              <select class="ct-input ct-select" id="occasion" name="occasion">
+                <option value="" disabled selected>Seçiniz (isteğe bağlı)</option>
+                <option value="none">Normal Ziyaret</option><option value="birthday">Doğum Günü</option>
+                <option value="anniversary">Yıl Dönümü</option><option value="engagement">Nişan</option>
+                <option value="business">İş Yemeği</option><option value="other">Diğer</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="ct-form-row ct-form-row--notes">
+            <div class="ct-field">
+              <label class="ct-label" for="notes">Özel İstekler &amp; Notlar</label>
+              <textarea class="ct-input ct-textarea" id="notes" name="notes" placeholder="Alerji bilgileri, masa tercihi, dekorasyon istekleri vb. belirtebilirsiniz."></textarea>
+            </div>
+            <div class="ct-submit-col">
+              <button type="submit" class="ct-submit form-submit">
+                <span>Rezervasyonu Tamamla</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+              <p class="ct-form-note">Rezervasyonunuz 24 saat içinde<br>e-posta veya telefon ile onaylanır.</p>
+            </div>
+          </div>
+
+        </form>
+
+        <div class="form-success ct-success" role="alert" aria-live="polite">
+          <div class="ct-success-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3 class="ct-success-title">Rezervasyonunuz Alındı!</h3>
+          <p class="ct-success-body">En kısa sürede sizinle iletişime geçeceğiz. Zeytun'u tercih ettiğiniz için teşekkür ederiz.</p>
+        </div>
+      </div>
+
+      <!-- 2. İletişim Bilgileri (4 kolon) -->
+      <div class="ct-info-grid zr-reveal">
+
+        <div class="ct-info-col">
+          <span class="ct-block-label">Adres</span>
+          <p class="ct-block-text">Bağdat Caddesi No: 142<br>Kadıköy, İstanbul 34710</p>
+          <a href="https://maps.google.com" target="_blank" rel="noopener" class="ct-link">Google Maps'te Aç →</a>
+        </div>
+
+        <div class="ct-info-col">
+          <span class="ct-block-label">Telefon &amp; E-posta</span>
+          <a href="tel:+902163487755" class="ct-block-text ct-block-text--d">+90 216 348 77 55</a>
+          <a href="tel:+902163487756" class="ct-block-text ct-block-text--d">+90 216 348 77 56</a>
+          <a href="mailto:rezervasyon@zeytunrestaurant.com" class="ct-block-text ct-block-text--d ct-block-text--sm">rezervasyon@zeytunrestaurant.com</a>
+          <a href="mailto:info@zeytunrestaurant.com" class="ct-block-text ct-block-text--d ct-block-text--sm">info@zeytunrestaurant.com</a>
+        </div>
+
+        <div class="ct-info-col">
+          <span class="ct-block-label">Çalışma Saatleri</span>
+          <div class="ct-hours">
+            <div class="ct-hours-row"><span>Pzt – Per</span><span>12:00 – 23:00</span></div>
+            <div class="ct-hours-row"><span>Cum – Cmt</span><span>12:00 – 01:00</span></div>
+            <div class="ct-hours-row"><span>Pazar</span><span>12:00 – 23:00</span></div>
+            <div class="ct-hours-row ct-hours-row--special"><span>Özel Günler</span><span>Arayın</span></div>
+          </div>
+        </div>
+
+        <div class="ct-info-col">
+          <span class="ct-block-label">Sosyal Medya</span>
+          <div class="ct-socials">
+            <a href="#" class="ct-social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a href="#" class="ct-social-link" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a href="#" class="ct-social-link" aria-label="Twitter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+              <span>Twitter</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 3. Haritada Göster -->
+      <div class="ct-map zr-reveal" role="img" aria-label="Harita konumu — Bağdat Caddesi No:142, Kadıköy, İstanbul">
+        <div class="ct-map-pin" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <p class="ct-map-label">Bağdat Caddesi No: 142, Kadıköy, İstanbul</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="ct-map-link">Haritada Göster →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Info strip -->
+  <section class="ct-strip" aria-label="Ulaşım bilgileri">
+    <div class="ct-strip-grid">
+
+      <div class="ct-strip-item zr-reveal">
+        <div class="ct-strip-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h3 class="ct-strip-title">Otopark</h3>
+        <p class="ct-strip-body">Restoranımıza 200 metre mesafede ücretli kapalı otopark mevcuttur.</p>
+      </div>
+
+      <div class="ct-strip-item zr-reveal ct-strip-item--2">
+        <div class="ct-strip-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1" y="6" width="22" height="13" rx="2"/><path d="M5 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/><line x1="12" y1="6" x2="12" y2="19"/><path d="M13 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+        </div>
+        <h3 class="ct-strip-title">Toplu Taşıma</h3>
+        <p class="ct-strip-body">Kadıköy metrosu ve Bağdat Caddesi otobüs duraklarına 5 dakika yürüme mesafesi.</p>
+      </div>
+
+      <div class="ct-strip-item zr-reveal ct-strip-item--3">
+        <div class="ct-strip-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <h3 class="ct-strip-title">Erişilebilirlik</h3>
+        <p class="ct-strip-body">Restoranımız engelli erişimine tamamen uygundur. Özel düzenleme için lütfen arayın.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo-text">Zeytun</a>
+          <p>2008'den bu yana İstanbul'da Anadolu'nun en seçkin lezzetlerini sofraya taşıyoruz.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram sayfamız">IG</a>
+            <a href="#" class="social-link" aria-label="Facebook sayfamız">FB</a>
+            <a href="#" class="social-link" aria-label="Twitter sayfamız">TW</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sayfalar</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="about.html">Hakkımızda</a></li>
+            <li><a href="menu.html">Menü</a></li>
+            <li><a href="gallery.html">Galeri</a></li>
+            <li><a href="contact.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Menü</h4>
+          <ul>
+            <li><a href="menu.html">Başlangıçlar</a></li>
+            <li><a href="menu.html">Ana Yemekler</a></li>
+            <li><a href="menu.html">Tatlılar</a></li>
+            <li><a href="menu.html">İçecekler</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item"><strong>📍</strong><span>Bağdat Caddesi No: 142, Kadıköy, İstanbul</span></div>
+            <div class="footer-contact-item"><strong>📞</strong><span><a href="tel:+902163487755">+90 216 348 77 55</a></span></div>
+            <div class="footer-contact-item"><strong>✉</strong><span><a href="mailto:rezervasyon@zeytunrestaurant.com">rezervasyon@zeytunrestaurant.com</a></span></div>
+            <div class="footer-contact-item"><strong>🕐</strong><span>Pzt–Per: 12:00–23:00 · Cum–Paz: 12:00–01:00</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Zeytun Restaurant. Tüm hakları saklıdır.</p>
+        <p>Tasarım: Zeytun Creative Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

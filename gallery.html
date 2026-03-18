@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zeytun Restaurant fotoğraf galerisi — restoran iç mekân fotoğrafları, yemek görselleri ve özel etkinlik anları. İstanbul Kadıköy'ün en güzel restoran atmosferi." />
+  <meta name="keywords" content="Zeytun restaurant galeri, restoran fotoğrafları, İstanbul restoran iç mekan, yemek fotoğrafları, Türk mutfağı görselleri" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Galeri — Zeytun Restaurant" />
+  <meta property="og:description" content="Zeytun Restaurant'ın atmosferini, yemeklerini ve özel anlarını fotoğraflarla keşfedin." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <title>Galeri — Zeytun Restaurant | Restoran Fotoğrafları | Kadıköy, İstanbul</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+</head>
+<body class="page-zr page-gallery">
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="zr-cursor" id="zrCursor" aria-hidden="true"></div>
+  <div class="zr-cursor-ring" id="zrCursorRing" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Zeytun Restaurant Ana Sayfa">
+        <span class="nav-logo-text">Zeytun</span>
+        <span class="nav-logo-sub">Restaurant &amp; Lounge</span>
+      </a>
+      <nav class="nav-links" role="navigation" aria-label="Ana gezinme menüsü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="about.html">Hakkımızda</a>
+        <a href="menu.html">Menü</a>
+        <a href="gallery.html" class="active" aria-current="page">Galeri</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+      <a href="contact.html#rezervasyon" class="nav-cta">Rezervasyon</a>
+      <button class="nav-toggle" aria-label="Navigasyon menüsünü aç" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-mobile" role="navigation" aria-label="Mobil navigasyon menüsü">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="about.html">Hakkımızda</a>
+    <a href="menu.html">Menü</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="contact.html">İletişim</a>
+    <a href="contact.html#rezervasyon" class="nav-cta">Rezervasyon Yap</a>
+  </nav>
+
+  <main>
+
+  <section class="ab-hero" aria-labelledby="gl-h1">
+    <div class="ab-hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800&q=85" alt="" loading="eager" fetchpriority="high" />
+      <div class="ab-hero-overlay"></div>
+    </div>
+    <div class="ab-hero-deco" aria-hidden="true">
+      <span class="ab-hero-est">Est. 2008</span>
+      <span class="ab-hero-deco-line"></span>
+    </div>
+    <div class="ab-hero-content">
+      <p class="ab-hero-eyebrow">
+        <span class="zr-eyebrow-dash"></span>
+        İç Mekân · Yemekler · Etkinlikler
+        <span class="zr-eyebrow-dash"></span>
+      </p>
+      <h1 id="gl-h1" class="ab-hero-title">Galeri</h1>
+      <p class="ab-hero-sub">Lezzetin, atmosferin ve<br>anların görsel hikâyesi.</p>
+    </div>
+    <div class="ab-hero-scroll" aria-hidden="true"><span class="ab-scroll-line"></span></div>
+  </section>
+
+  <section class="gl-wrap" id="galeri" aria-label="Fotoğraf galerisi">
+
+    <div class="gallery-filter gl-filter" role="group" aria-label="Galeri filtresi">
+      <button class="menu-filter-btn gl-tab active" data-filter="all">Tümü</button>
+      <button class="menu-filter-btn gl-tab" data-filter="ic-mekan">İç Mekân</button>
+      <button class="menu-filter-btn gl-tab" data-filter="yemekler">Yemekler</button>
+      <button class="menu-filter-btn gl-tab" data-filter="etkinlik">Etkinlikler</button>
+    </div>
+
+    <div class="gl-grid" id="gallery-grid">
+
+      <figure class="gallery-item gl-item gl-tall" data-category="ic-mekan">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=85" alt="Zeytun Restaurant ana salon — amber ışıklar ve tahta masa düzeniyle sıcak atmosfer" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Ana Salon</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="yemekler">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=85" alt="Kuzu incik güveç — Zeytun'un imza yemeği, toprak kap içinde sunulmuş" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Kuzu İncik Güveç</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="yemekler">
+        <img src="images/fistikli-kuru-baklava-136e-4.webp" alt="Fıstıklı baklava — Gaziantep antep fıstığı ile hazırlanmış tatlı tabağı sunumu" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Fıstıklı Baklava</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item gl-tall" data-category="etkinlik">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=85" alt="Zeytun Restaurant özel kutlama etkinliği — süslenmiş salon ve misafirler" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Özel Etkinlik</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item gl-wide" data-category="ic-mekan">
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=85" alt="Zeytun Restaurant özel masa düzeni — mumlar ve çiçeklerle hazırlanmış romantik sofra" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Özel Masa Düzeni</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="yemekler">
+        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&q=85" alt="Kekikli ızgara levrek — Ege usulü taze balık, taze otlar ve limon ile servis" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Izgara Levrek</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="ic-mekan">
+        <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?w=800&q=85" alt="Zeytun Restaurant akşam atmosferi — mum ışığında romantik masa düzeni" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Akşam Atmosferi</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item gl-tall" data-category="yemekler">
+        <img src="images/meze tabağı.png" alt="Zeytun meze tabağı — humus, babagannuş ve haydari çeşitleri" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Meze Tabağı</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="etkinlik">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=85" alt="Zeytun Restaurant şarap tadım etkinliği — bardaklar ve seçilmiş Türk şarapları" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Şarap Tadımı</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item gl-wide" data-category="ic-mekan">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=85" alt="Zeytun Restaurant geniş salon — misafirlere hizmet veren özenle hazırlanmış masalar" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Geniş Salon</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="yemekler">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&q=85" alt="Zeytinyağlı Ege salatası — mevsim yeşillikleri, domates ve zeytinle taze salata" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Ege Salatası</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="yemekler">
+        <img src="images/özel tabak.jpg" alt="Zeytun Restaurant ana yemek tabağı — günün özel tabağı özentili sunum" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Özel Tabak</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="ic-mekan">
+        <img src="images/bar alanı.webp" alt="Zeytun Restaurant bar alanı — seçkin içecekler ve sıcak ambiyans" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Bar Alanı</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="etkinlik">
+        <img src="images/iş yemeği masa düzeni.jpeg" alt="Zeytun Restaurant iş yemeği düzeni — kurumsal toplantı için hazırlanmış büyük masa" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">İş Yemeği</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item" data-category="yemekler">
+        <img src="images/bonfile dilimi.webp" alt="Zeytun imzalı et yemeği — özenle hazırlanmış bonfile dilimi ve garnitürleri" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">İmza Yemeği</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item gl-item gl-tall" data-category="ic-mekan">
+        <img src="images/teras.webp" alt="Zeytun Restaurant dış mekan terası — gece manzarası ve İstanbul manzarası" loading="lazy" />
+        <figcaption class="gl-cap">
+          <span class="gl-cap-icon" aria-hidden="true">+</span>
+          <span class="gl-cap-text">Teras</span>
+        </figcaption>
+      </figure>
+
+    </div>
+
+  </section>
+
+</main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Fotoğraf büyütme paneli">
+    <button class="lightbox-close" aria-label="Kapat">✕</button>
+    <button class="lightbox-prev" aria-label="Önceki fotoğraf">‹</button>
+    <img class="lightbox-img" src="" alt="" />
+    <button class="lightbox-next" aria-label="Sonraki fotoğraf">›</button>
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo-text">Zeytun</a>
+          <p>2008'den bu yana İstanbul'da Anadolu'nun en seçkin lezzetlerini sofraya taşıyoruz.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram sayfamız">IG</a>
+            <a href="#" class="social-link" aria-label="Facebook sayfamız">FB</a>
+            <a href="#" class="social-link" aria-label="Twitter sayfamız">TW</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sayfalar</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="about.html">Hakkımızda</a></li>
+            <li><a href="menu.html">Menü</a></li>
+            <li><a href="gallery.html">Galeri</a></li>
+            <li><a href="contact.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Menü</h4>
+          <ul>
+            <li><a href="menu.html">Başlangıçlar</a></li>
+            <li><a href="menu.html">Ana Yemekler</a></li>
+            <li><a href="menu.html">Tatlılar</a></li>
+            <li><a href="menu.html">İçecekler</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item"><strong>📍</strong><span>Bağdat Caddesi No: 142, Kadıköy, İstanbul</span></div>
+            <div class="footer-contact-item"><strong>📞</strong><span><a href="tel:+902163487755">+90 216 348 77 55</a></span></div>
+            <div class="footer-contact-item"><strong>✉</strong><span><a href="mailto:rezervasyon@zeytunrestaurant.com">rezervasyon@zeytunrestaurant.com</a></span></div>
+            <div class="footer-contact-item"><strong>🕐</strong><span>Pzt–Per: 12:00–23:00 · Cum–Paz: 12:00–01:00</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Zeytun Restaurant. Tüm hakları saklıdır.</p>
+        <p>Tasarım: Zeytun Creative Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

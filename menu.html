@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zeytun Restaurant menüsü — başlangıçlar, ana yemekler, tatlılar ve içecekler. Geleneksel Türk mutfağından modern yorumlar. Fiyatlar ve açıklamalar." />
+  <meta name="keywords" content="Zeytun restaurant menü, Türk yemekleri fiyatları, İstanbul restoran menü, Kadıköy yemek listesi, kuzu güveç, baklava, meze" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Menü — Zeytun Restaurant" />
+  <meta property="og:description" content="Başlangıçlardan tatlılara uzanan Zeytun menüsünü keşfedin. Geleneksel Türk mutfağının en güzel örnekleri." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <title>Menü — Zeytun Restaurant | Geleneksel Türk Mutfağı | Kadıköy, İstanbul</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+</head>
+<body class="page-zr page-menu">
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="zr-cursor" id="zrCursor" aria-hidden="true"></div>
+  <div class="zr-cursor-ring" id="zrCursorRing" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Zeytun Restaurant Ana Sayfa">
+        <span class="nav-logo-text">Zeytun</span>
+        <span class="nav-logo-sub">Restaurant &amp; Lounge</span>
+      </a>
+      <nav class="nav-links" role="navigation" aria-label="Ana gezinme menüsü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="about.html">Hakkımızda</a>
+        <a href="menu.html" class="active" aria-current="page">Menü</a>
+        <a href="gallery.html">Galeri</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+      <a href="contact.html#rezervasyon" class="nav-cta">Rezervasyon</a>
+      <button class="nav-toggle" aria-label="Navigasyon menüsünü aç" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-mobile" role="navigation" aria-label="Mobil navigasyon menüsü">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="about.html">Hakkımızda</a>
+    <a href="menu.html">Menü</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="contact.html">İletişim</a>
+    <a href="contact.html#rezervasyon" class="nav-cta">Rezervasyon Yap</a>
+  </nav>
+
+  <main>
+
+  <!-- §1 HERO — matches about page exactly -->
+  <section class="ab-hero" aria-label="Menü sayfa başlığı">
+    <div class="ab-hero-bg" aria-hidden="true">
+      <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&q=85"
+        alt=""
+        loading="eager"
+        fetchpriority="high"
+      />
+      <div class="ab-hero-overlay"></div>
+    </div>
+
+    <div class="ab-hero-deco" aria-hidden="true">
+      <span class="ab-hero-est">Est. 2008</span>
+      <span class="ab-hero-deco-line"></span>
+    </div>
+
+    <div class="ab-hero-content">
+      <p class="ab-hero-eyebrow">
+        <span class="zr-eyebrow-dash"></span>
+        Başlangıçlar · Ana Yemekler · Tatlılar · İçecekler
+        <span class="zr-eyebrow-dash"></span>
+      </p>
+      <h1 id="mn-h1" class="ab-hero-title">Menümüz</h1>
+      <p class="ab-hero-sub">
+        Toprağından sofraya,<br>
+        her lokma bir hikâye.
+      </p>
+    </div>
+
+    <div class="ab-hero-scroll" aria-hidden="true">
+      <span class="ab-scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- §2 MENU BODY -->
+  <section class="mn-wrap" id="menu" aria-label="Yemek menüsü">
+
+    <!-- Category filter tabs — JS requires .menu-filter-btn + data-category -->
+    <nav class="mn-filter" role="tablist" aria-label="Menü kategorileri">
+      <button class="menu-filter-btn mn-tab active" data-category="baslangiçlar" role="tab" aria-selected="true">
+        <span class="mn-tab-num" aria-hidden="true">01</span><span>Başlangıçlar</span>
+      </button>
+      <button class="menu-filter-btn mn-tab" data-category="ana-yemekler" role="tab" aria-selected="false">
+        <span class="mn-tab-num" aria-hidden="true">02</span><span>Ana Yemekler</span>
+      </button>
+      <button class="menu-filter-btn mn-tab" data-category="tatlilar" role="tab" aria-selected="false">
+        <span class="mn-tab-num" aria-hidden="true">03</span><span>Tatlılar</span>
+      </button>
+      <button class="menu-filter-btn mn-tab" data-category="icecekler" role="tab" aria-selected="false">
+        <span class="mn-tab-num" aria-hidden="true">04</span><span>İçecekler</span>
+      </button>
+    </nav>
+
+    <!-- ---- Başlangıçlar ---- -->
+    <div class="menu-category mn-cat active" data-category="baslangiçlar" id="baslangiçlar" role="tabpanel" aria-label="Başlangıçlar kategorisi">
+      <header class="mn-cat-head zr-reveal">
+        <div class="mn-cat-head-text">
+          <span class="zr-tag">01 · Başlangıçlar</span>
+          <h2 class="mn-cat-title">Lezzetin<em>ilk perdesi</em></h2>
+        </div>
+        <span class="mn-cat-ghost" aria-hidden="true">01</span>
+      </header>
+      <div class="mn-list">
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Zeytun Meze Tabağı</h3><p class="mn-item-desc">Humus, baba ghanoush, haydari ve taze otlu peynirden oluşan dört çeşit meze. Sıcak lavaş ekmeği ile servis edilir.</p></div><span class="mn-item-price">₺220</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Mercimek Çorbası</h3><p class="mn-item-desc">Kırmızı mercimek, sarımsak ve köy yoğurduyla hazırlanan ev yapımı çorba. Taze limon ile.</p></div><span class="mn-item-price">₺95</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Sigara Böreği</h3><p class="mn-item-desc">Taze Ezine peyniri ve taze maydanozla dolu, altın rengi kızarmış ince yufka böreği. (6 adet)</p></div><span class="mn-item-price">₺155</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Közlenmiş Patlıcan Salatası</h3><p class="mn-item-desc">Açık ateşte közlenmiş patlıcan, sarımsak, limon suyu ve sızma zeytinyağı ile hazırlanır.</p></div><span class="mn-item-price">₺145</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Domates Çorbası <span class="mn-badge">Şefin Önerisi</span></h3><p class="mn-item-desc">Bahçemizden taze domates, fesleğen ve mascarpone peyniri ile. İnce kızarmış ekmek ile servis edilir.</p></div><span class="mn-item-price">₺110</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Midye Dolma</h3><p class="mn-item-desc">Pirinç, baharat ve fıstık ile doldurulmuş taze midye dolması. Limon ile servis edilir. (8 adet)</p></div><span class="mn-item-price">₺175</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Zeytinyağlı Enginar</h3><p class="mn-item-desc">Taze enginar, havuç, bezelye ve dereotu ile zeytinyağında pişirilmiş Ege mutfağının vazgeçilmezi.</p></div><span class="mn-item-price">₺165</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Karides Güveç</h3><p class="mn-item-desc">Karadeniz karidesi, domates sosu ve kaşar peyniri ile fırın güveçte pişirilir. (Başlangıç porsiyon)</p></div><span class="mn-item-price">₺275</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+      </div>
+    </div>
+
+    <!-- ---- Ana Yemekler ---- -->
+    <div class="menu-category mn-cat" data-category="ana-yemekler" id="ana-yemekler" role="tabpanel" aria-label="Ana yemekler kategorisi">
+      <header class="mn-cat-head zr-reveal">
+        <div class="mn-cat-head-text">
+          <span class="zr-tag">02 · Ana Yemekler</span>
+          <h2 class="mn-cat-title">Sofraya<em>şöleni</em></h2>
+        </div>
+        <span class="mn-cat-ghost" aria-hidden="true">02</span>
+      </header>
+      <div class="mn-list">
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Kuzu İncik Güveç <span class="mn-badge mn-badge--sig">İmza Yemek</span></h3><p class="mn-item-desc">Domates, biber ve özel baharatlarla 6 saat pişirilmiş kuzu incik. Toprak güveçte, bulgur pilavı ile servis edilir.</p></div><span class="mn-item-price">₺485</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Kekikli Izgara Levrek</h3><p class="mn-item-desc">Ege'nin taze levreği, kekik ve limon yağıyla marine edilerek odun ateşinde ızgara yapılır. Köy salatası ile.</p></div><span class="mn-item-price">₺420</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Adana Kebabı</h3><p class="mn-item-desc">Elde yoğrulmuş acılı kuzu kıyma şiş. Sumak soğan, közlenmiş biber ve lavaş ile geleneksel usulde sunulur.</p></div><span class="mn-item-price">₺345</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Hünkâr Beğendi</h3><p class="mn-item-desc">Fırınlanmış patlıcan ve kaşar püresi üzerinde dana kuşbaşı ile domates sosu. Saraydan sofranıza.</p></div><span class="mn-item-price">₺395</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Tavuk Şiş</h3><p class="mn-item-desc">Yoğurt ve baharatlı marine ile 12 saat bekletilmiş tavuk şiş. Pilav ve ezme ile.</p></div><span class="mn-item-price">₺295</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Balık Güveç</h3><p class="mn-item-desc">Günün balığı, mevsim sebzeleri, domates ve zeytinyağı ile fırında hazırlanan geleneksel güveç.</p></div><span class="mn-item-price">₺445</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Karides Sote <span class="mn-badge">Yeni</span></h3><p class="mn-item-desc">Sarımsak, taze kekik, tereyağı ve limonla hazırlanan karides sote. Ekmekle veya makarna ile.</p></div><span class="mn-item-price">₺375</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Karışık Izgara</h3><p class="mn-item-desc">Şiş, köfte, tavuk kanat ve kuzu pirzola. Pilav, közlenmiş sebze ve cacık ile tam bir şölen tabağı.</p></div><span class="mn-item-price">₺545</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+      </div>
+    </div>
+
+    <!-- ---- Tatlılar ---- -->
+    <div class="menu-category mn-cat" data-category="tatlilar" id="tatlilar" role="tabpanel" aria-label="Tatlılar kategorisi">
+      <header class="mn-cat-head zr-reveal">
+        <div class="mn-cat-head-text">
+          <span class="zr-tag">03 · Tatlılar</span>
+          <h2 class="mn-cat-title">Şekerin<em>büyüsü</em></h2>
+        </div>
+        <span class="mn-cat-ghost" aria-hidden="true">03</span>
+      </header>
+      <div class="mn-list">
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Fıstıklı Baklava <span class="mn-badge mn-badge--best">En Çok Sevilen</span></h3><p class="mn-item-desc">Gaziantep antep fıstığı ile kat kat yufkadan hazırlanan, güllü şerbete yatırılmış ev yapımı baklava. (2 dilim)</p></div><span class="mn-item-price">₺185</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Fırın Sütlaç</h3><p class="mn-item-desc">Pirinç, taze süt ve gülsuyu ile aromalandırılmış, fırında altın rengi kabuklu geleneksel sütlaç.</p></div><span class="mn-item-price">₺135</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Künefe</h3><p class="mn-item-desc">Antakya usulü tel kadayıf, Hatay tuzsuz peyniri, şerbet ve Antep fıstığı ile sıcak servis edilir.</p></div><span class="mn-item-price">₺175</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Ev Yapımı Dondurma Tabağı</h3><p class="mn-item-desc">Üç çeşit günlük yapım dondurma: mastic (sakız), gül suyu ve çikolata. Taze mevsim meyveleri ile.</p></div><span class="mn-item-price">₺155</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Şekerpare</h3><p class="mn-item-desc">Şerbetli, ağızda dağılan irmik kurabiyesi. Geleneksel Osmanlı mutfağından sofranıza. (3 adet)</p></div><span class="mn-item-price">₺125</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Trileçe <span class="mn-badge">Yeni</span></h3><p class="mn-item-desc">Üç farklı süt ile hazırlanan ıslak kek, karamelize şeker sosu ve taze meyvelerle modern bir dokunuş.</p></div><span class="mn-item-price">₺155</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+      </div>
+    </div>
+
+    <!-- ---- İçecekler ---- -->
+    <div class="menu-category mn-cat" data-category="icecekler" id="icecekler" role="tabpanel" aria-label="İçecekler kategorisi">
+      <header class="mn-cat-head zr-reveal">
+        <div class="mn-cat-head-text">
+          <span class="zr-tag">04 · İçecekler</span>
+          <h2 class="mn-cat-title">Damakta<em>serinlik</em></h2>
+        </div>
+        <span class="mn-cat-ghost" aria-hidden="true">04</span>
+      </header>
+      <div class="mn-list">
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Türk Çayı</h3><p class="mn-item-desc">Doğu Karadeniz'den özel getirilen yaprak çay, ince belli bardakta demlenerek servis edilir.</p></div><span class="mn-item-price">₺48</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Türk Kahvesi</h3><p class="mn-item-desc">Geleneksel bakır cezvede hazırlanan Türk kahvesi. Lokum ile. (Az, orta veya çok şekerli)</p></div><span class="mn-item-price">₺72</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Taze Portakal Suyu</h3><p class="mn-item-desc">Günlük taze sıkılmış mevsim portakalından. Şekersiz, saf lezzet.</p></div><span class="mn-item-price">₺95</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Zeytun Limonatası</h3><p class="mn-item-desc">Taze limon, organik bal, nane ve gül suyu ile ev yapımı özel Zeytun limonatası.</p></div><span class="mn-item-price">₺95</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Ayran</h3><p class="mn-item-desc">Günlük taze köy yoğurdundan yapılan, hafif tuzlu geleneksel Türk içeceği.</p></div><span class="mn-item-price">₺58</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Şalgam Suyu</h3><p class="mn-item-desc">Adana usulü geleneksel fermente şalgam suyu. Siyah havuç ve turp ile. (Acılı veya sade)</p></div><span class="mn-item-price">₺62</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Mevsim Meyve Suyu</h3><p class="mn-item-desc">Her gün değişen mevsim meyvelerinden taze sıkılmış. Garson'a sorunuz.</p></div><span class="mn-item-price">₺105</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+        <div class="mn-item zr-reveal"><div class="mn-item-main"><h3 class="mn-item-name">Şarap · Bira · Alkollü İçecekler</h3><p class="mn-item-desc">Türkiye'nin önde gelen bağlarından seçme şaraplar, ithal ve yerli bira seçenekleri. Detay için garsonunuza danışın.</p></div><span class="mn-item-price">Sorunuz</span><div class="mn-item-edge" aria-hidden="true"></div></div>
+      </div>
+    </div>
+
+    <p class="mn-footnote">Fiyatlara KDV dahildir · Alerji ve özel diyet bilgileri için personelimize danışınız · Menümüz mevsime göre değişebilir</p>
+
+  </section>
+
+</main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo-text">Zeytun</a>
+          <p>2008'den bu yana İstanbul'da Anadolu'nun en seçkin lezzetlerini sofraya taşıyoruz.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram sayfamız">IG</a>
+            <a href="#" class="social-link" aria-label="Facebook sayfamız">FB</a>
+            <a href="#" class="social-link" aria-label="Twitter sayfamız">TW</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sayfalar</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="about.html">Hakkımızda</a></li>
+            <li><a href="menu.html">Menü</a></li>
+            <li><a href="gallery.html">Galeri</a></li>
+            <li><a href="contact.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Menü</h4>
+          <ul>
+            <li><a href="menu.html">Başlangıçlar</a></li>
+            <li><a href="menu.html">Ana Yemekler</a></li>
+            <li><a href="menu.html">Tatlılar</a></li>
+            <li><a href="menu.html">İçecekler</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item"><strong>📍</strong><span>Bağdat Caddesi No: 142, Kadıköy, İstanbul</span></div>
+            <div class="footer-contact-item"><strong>📞</strong><span><a href="tel:+902163487755">+90 216 348 77 55</a></span></div>
+            <div class="footer-contact-item"><strong>✉</strong><span><a href="mailto:rezervasyon@zeytunrestaurant.com">rezervasyon@zeytunrestaurant.com</a></span></div>
+            <div class="footer-contact-item"><strong>🕐</strong><span>Pzt–Per: 12:00–23:00 · Cum–Paz: 12:00–01:00</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Zeytun Restaurant. Tüm hakları saklıdır.</p>
+        <p>Tasarım: Zeytun Creative Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
